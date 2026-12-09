@@ -1,0 +1,135 @@
+.nc-checkout-page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.nc-checkout-grid {
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.nc-checkout-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.nc-form-section {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.nc-form-section h2 {
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+
+.nc-field-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.9rem;
+}
+
+.nc-field-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.nc-field-grid span {
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.nc-field-grid input {
+  padding: 0.6rem 0.78rem;
+  border-radius: 9px;
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+  color: var(--text);
+  font-size: 0.9rem;
+}
+
+.nc-span-2 {
+  grid-column: 1 / -1;
+}
+
+.nc-sim-check {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.nc-place-order-btn {
+  width: 100%;
+  padding: 0.9rem 1.2rem;
+  font-size: 1rem;
+}
+
+.nc-checkout-items {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  max-height: 270px;
+  overflow-y: auto;
+}
+
+.nc-mini-item {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: 0.82rem;
+}
+
+.nc-mini-item img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  padding: 0.2rem;
+  flex-shrink: 0;
+}
+
+.nc-mini-item div {
+  flex: 1;
+  min-width: 0;
+}
+
+.nc-mini-item p {
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.nc-mini-item span {
+  color: var(--text-muted);
+  font-size: 0.75rem;
+}
+
+@media (max-width: 900px) {
+  .nc-checkout-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .nc-field-grid {
+    grid-template-columns: 1fr;
+  }
+}
